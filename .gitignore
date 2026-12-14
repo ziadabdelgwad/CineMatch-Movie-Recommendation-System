@@ -1,0 +1,24 @@
+
+# API secrets
+**/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# Dataset files
+/data/*.csv
+
+# API secrets
+**/secrets.toml
+.env 
