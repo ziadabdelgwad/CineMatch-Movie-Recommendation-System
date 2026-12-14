@@ -1,13 +1,14 @@
-
 # API secrets
 **/secrets.toml
 .env
 
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .venv/
 venv/
+env/
 
 # VS Code
 .vscode/
@@ -15,10 +16,19 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-
 # Dataset files
 /data/*.csv
 
-# API secrets
-**/secrets.toml
-.env 
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Testing and cache
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Streamlit
+.streamlit/secrets.toml
